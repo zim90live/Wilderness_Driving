@@ -2,6 +2,8 @@
 
 驾驶原创双轴四驱越野车 SABLE，穿过松岭林区的碎石山路、交叉轴、浅滩和泥地。单人、本地运行，支持键盘、鼠标和手柄。主线为一条 2.28 km 的计时环线。另有十条可反复试车的路线。
 
+[项目进度](PROGRESS.md)　[版本记录](CHANGELOG.md)　[开发路线图](ROADMAP.md)
+
 ![荒野驾驶实机启动画面](docs/launch.png)
 
 [查看车辆外观](docs/sable.png)　[驾驶位](docs/cockpit.png)　[雨天](docs/rain.png)　[林区日落](docs/sunset.png)　[夜间照明](docs/night.png)　[试车数据](docs/charts.png)　[稳定辅助](docs/stability.png)　[悬架运动](docs/suspension.png)
