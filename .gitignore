@@ -1,0 +1,25 @@
+.godot/
+*.blend[0-9]*
+.DS_Store
+__pycache__/
+*.log
+build/
+
+# Local exports, archives and recorded demos
+*.app/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.dmg
+*.pkg
+*.exe
+*.pck
+*.apk
+*.aab
+*.ipa
+docs/*.mp4
+.env
+.env.*
